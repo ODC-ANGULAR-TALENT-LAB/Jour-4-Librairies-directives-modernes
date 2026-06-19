@@ -1,0 +1,11 @@
+<button (click)="toggleMenu()">Toggle Menu</button>
+
+@if (showMenu) {
+  <ul class="menu">
+    @for (link of links; track link) {
+      <li>
+        <a href="#" [class.active]="link === activeLink" (click)="setActive(link)">{{ link }}</a>
+      </li>
+    }
+  </ul>
+}

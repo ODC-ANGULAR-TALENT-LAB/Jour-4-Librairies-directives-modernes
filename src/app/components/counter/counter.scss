@@ -1,0 +1,25 @@
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.counter span {
+  min-width: 40px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.red {
+  color: red;
+}
+
+.green {
+  color: green;
+}
+
+.gray {
+  color: gray;
+}

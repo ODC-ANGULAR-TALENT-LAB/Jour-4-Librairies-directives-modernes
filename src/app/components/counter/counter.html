@@ -1,0 +1,11 @@
+<div class="counter">
+  <button (click)="decrement()">-</button>
+
+  <span [ngClass]="{
+    'red': count < 0,
+    'green': count > 0,
+    'gray': count === 0
+  }">{{ count }}</span>
+
+  <button (click)="increment()">+</button>
+</div>
